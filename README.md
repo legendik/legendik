@@ -7,6 +7,4 @@ Developer Experience engineer at [AlmaCareer](https://github.com/almacareer). I 
 - **[ha-ixcommand](https://github.com/legendik/ha-ixcommand)** — Home Assistant integration for iX command systems
 - **[dotfiles](https://github.com/legendik/dotfiles)** — zsh + Powerlevel10k, managed with stow
 
-Writing at [sneberger.cz](https://sneberger.cz).
-
 [sneberger.cz](https://sneberger.cz) · [LinkedIn](https://www.linkedin.com/in/SnebergerMarek) · [Twitter](https://twitter.com/SnebergerMarek)
